@@ -80,7 +80,7 @@ Built from my work managing IT suppliers and budgets: connectivity, hardware and
 
 Want this adapted to your organisation (your own register columns, a link to your ITSM or finance tool, Teams or email reminders, multi-currency or a CAPEX plan)? Get in touch:
 
-- Website (contact form): [inigogonzalezgarcia.github.io](https://inigogonzalezgarcia.github.io/about.html#contacto)
+- Website (contact form): [inigogonzalezgarcia.com](https://inigogonzalezgarcia.com/about.html#contacto)
 - LinkedIn: [linkedin.com/in/igonzalez93](https://www.linkedin.com/in/igonzalez93)
 
 ## License
